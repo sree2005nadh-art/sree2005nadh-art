@@ -1,16 +1,25 @@
-## Hi there 👋
+ 👋# Hey there! 👋 I'm Sreenadh
 
-<!--
-**sree2005nadh-art/sree2005nadh-art** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🏛️ Architecture Student | Technology Enthusiast
 
-Here are some ideas to get you started:
+I'm exploring the intersection of architecture, technology and computational design.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔍 Interests
+- Computational Architecture
+- Blender & 3D Modelling
+- AI-powered Design
+- Python & Automation
+- Parametric Design
+
+### 🚀 Currently Exploring
+- Open-source development
+- AI workflows for architecture
+- Computational design tools
+
+### 🎯 My Goal
+To combine architecture and emerging technologies
+to create innovative design solutions.
+
+---
+Always learning. Always creating. 
+
